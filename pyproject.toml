@@ -1,7 +1,7 @@
 [project]
 name = "interlight-telegram-bot"
 version = "0.1.0"
-description = ""
+description = "interlight Smart City & Home Telegram bot"
 authors = [
     {name = "Maksim Legeyda",email = "Maksim.legeyda@gefera.ru"}
 ]
